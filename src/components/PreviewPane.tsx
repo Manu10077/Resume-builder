@@ -7,11 +7,11 @@ export function PreviewPane() {
   const fontFamilyClass = isSerif ? 'font-serif' : 'font-sans';
 
   return (
-    <div className="h-full overflow-y-auto bg-slate-200 p-8 flex justify-center print:p-0 print:bg-white print:overflow-visible">
+    <div className="flex-1 overflow-auto bg-slate-200 p-2 sm:p-8 flex justify-center print:p-0 print:bg-white print:overflow-visible">
       
       {/* A4 Paper Container */}
       <div 
-        className={`bg-white w-[210mm] min-h-[297mm] shadow-2xl p-12 print:shadow-none print:w-full print:p-0 print:m-0 print:overflow-hidden ${fontFamilyClass} shrink-0 origin-top transform sm:scale-75 md:scale-90 xl:scale-100 print:scale-100 transition-transform`}
+        className={`bg-white w-[210mm] min-h-[297mm] shadow-2xl p-8 sm:p-12 print:shadow-none print:w-full print:p-0 print:m-0 print:overflow-visible ${fontFamilyClass} shrink-0 origin-top transform scale-[0.45] sm:scale-[0.7] md:scale-90 lg:scale-[0.8] xl:scale-100 print:scale-100 transition-transform mb-[600px] sm:mb-[200px] lg:mb-0`}
       >
         <header className="border-b-2 border-slate-800 pb-6 mb-6">
           <h1 className={`text-4xl font-bold text-slate-900 mb-2 ${isSerif ? 'tracking-tight' : 'tracking-wide'}`}>
